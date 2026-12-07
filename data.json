@@ -75,25 +75,25 @@
     "2026-Q4": {
       "quartal": "Q4",
       "jahr": "2026",
-      "totalCases": 3124,
+      "totalCases": 3795,
       "values": {
-        "besuche": 82,
-        "geriatrie": 283,
-        "video": 4,
+        "besuche": 127,
+        "geriatrie": 380,
+        "video": 19,
         "pflege": 0,
-        "impf": 771,
-        "chir": 134,
-        "us": 105,
-        "basis": 249
+        "impf": 1002,
+        "chir": 210,
+        "us": 162,
+        "basis": 355
       },
       "checks": {
         "zusammen": true,
         "zeiten": true
       },
-      "savedAt": "2026-11-12T20:03:00.408Z",
-      "metCount": 5,
+      "savedAt": "2026-12-07T08:50:08.703Z",
+      "metCount": 6,
       "tier": 2,
-      "dayOfQuarter": 43,
+      "dayOfQuarter": 68,
       "totalDays": 92
     }
   }
